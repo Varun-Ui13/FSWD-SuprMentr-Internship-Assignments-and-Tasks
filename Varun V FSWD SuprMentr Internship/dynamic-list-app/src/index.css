@@ -1,0 +1,22 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', 'Garamond', serif;
+  background: linear-gradient(135deg, #eae8e3 0%, #e0ddd8 100%);
+  padding: 40px 20px;
+  color: #3d2817;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+

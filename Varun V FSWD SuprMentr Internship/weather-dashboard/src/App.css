@@ -1,0 +1,257 @@
+﻿.dashboard {
+    max-width: 420px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 32px 28px;
+    color: #fff;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.header h1 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.header p {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+}
+
+.search-bar input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #fff;
+    color: #764ba2;
+}
+
+.search-bar button:hover {
+    background: #f0e6ff;
+}
+
+.state-box {
+    text-align: center;
+    padding: 24px 0;
+    border-radius: 10px;
+}
+
+.state-box.loading {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.state-box.error {
+    background: rgba(231, 76, 60, 0.25);
+    color: #fdd;
+    padding: 14px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top: 3px solid #fff;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.result-card {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.result-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.result-top img {
+    width: 64px;
+    height: 64px;
+}
+
+.result-top h2 {
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+
+.desc {
+    font-size: 14px;
+    opacity: 0.85;
+    text-transform: capitalize;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.grid-box {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 12px 8px;
+    text-align: center;
+}
+
+.grid-label {
+    display: block;
+    font-size: 11px;
+    opacity: 0.7;
+    margin-bottom: 4px;
+}
+
+.grid-value {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.app-theme-weather-dashboard {
+  --theme-primary: #00D4FF;
+  --theme-accent: #00F7FF;
+  --theme-bg: #001a2e;
+  --theme-surface: #ffffff;
+  --theme-text: #FFFFFF;
+}
+
+.app-theme-weather-dashboard .dashboard {
+  background: linear-gradient(135deg, #001a2e 0%, #003d5c 50%, #001f38 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  border: 3px solid #00D4FF;
+  box-shadow: 0 0 50px rgba(0, 212, 255, 0.8), inset 0 0 20px rgba(0, 247, 255, 0.2);
+}
+
+.app-theme-weather-dashboard h1 {
+  color: #00F7FF;
+  text-shadow: 0 0 20px rgba(0, 247, 255, 1), 0 0 40px rgba(0, 212, 255, 0.6);
+  font-weight: 800;
+}
+
+.app-theme-weather-dashboard button {
+  background: linear-gradient(135deg, #00D4FF, #00F7FF);
+  color: #001a2e;
+  border: 2px solid #00F7FF;
+  border-radius: 10px;
+  font-weight: 800;
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.8), inset 0 0 10px rgba(255, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.app-theme-weather-dashboard button:hover {
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 0 60px rgba(0, 247, 255, 1), 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+:root {
+  --ui-bg: #f8f5f0;
+  --ui-text: #2f1b12;
+  --ui-primary: #ff6b35;
+  --ui-accent: #ffd166;
+  --ui-radius: 16px;
+  --ui-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}
+
+body {
+  font-family: "Trebuchet MS", "Lucida Sans", sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, color-mix(in srgb, var(--ui-accent) 26%, transparent), transparent 28%),
+    radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--ui-primary) 24%, transparent), transparent 32%),
+    var(--ui-bg);
+  color: var(--ui-text);
+}
+
+#root,
+main,
+.container,
+.app,
+.wrapper,
+.form-container,
+.card,
+.section {
+  border-radius: var(--ui-radius);
+}
+
+button,
+.btn,
+input[type='submit'] {
+  background: linear-gradient(120deg, var(--ui-primary), color-mix(in srgb, var(--ui-primary) 62%, var(--ui-accent)));
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  box-shadow: var(--ui-shadow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+input[type='submit']:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.06);
+}
+
+input,
+select,
+textarea {
+  border: 1px solid color-mix(in srgb, var(--ui-primary) 40%, #ffffff);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ui-bg) 88%, #ffffff);
+  color: var(--ui-text);
+}
+
+nav,
+header,
+.card,
+.list-item,
+.table-container,
+article,
+section {
+  box-shadow: var(--ui-shadow);
+}
+
+a {
+  color: var(--ui-primary);
+}
+/* COPILOT_THEME_END: weather-dashboard */
+

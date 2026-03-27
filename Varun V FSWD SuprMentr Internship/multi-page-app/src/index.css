@@ -1,0 +1,11 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: linear-gradient(135deg, #eae8e3 0%, #e0ddd8 100%);
+  color: #3d2817;
+}
+

@@ -1,0 +1,198 @@
+﻿.app-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.form-card h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #0f172a;
+}
+
+.subtitle {
+  margin-top: 6px;
+  margin-bottom: 18px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.field-group {
+  margin-bottom: 14px;
+}
+
+.field-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.field-group input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.field-group input:focus {
+  border-color: #2563eb;
+}
+
+.signup-btn {
+  width: 100%;
+  margin-top: 4px;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background: #1d4ed8;
+}
+
+.error-text {
+  margin-top: 6px;
+  margin-bottom: 0;
+  font-size: 13px;
+  color: #dc2626;
+}
+
+.success-text {
+  margin-top: 14px;
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #16a34a;
+  font-weight: 600;
+  text-align: center;
+}
+
+.strength-text {
+  margin-top: 6px;
+  margin-bottom: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+.strength-text span {
+  font-weight: 600;
+}
+
+.app-theme-smart-signup {
+  --theme-primary: #FF0080;
+  --theme-accent: #FF66FF;
+  --theme-bg: #1a001a;
+  --theme-surface: #ffffff;
+  --theme-text: #FFFFFF;
+}
+
+.app-theme-smart-signup {
+  background: linear-gradient(135deg, #1a001a 0%, #3d003d 50%, #2a0a2a 100%);
+  min-height: 100vh;
+  padding: 2rem;
+  border-radius: 20px;
+}
+
+.app-theme-smart-signup button {
+  background: linear-gradient(135deg, #FF0080, #FF66FF);
+  border-radius: 10px;
+  border: 2px solid #FF99FF;
+  color: #FFFFFF;
+  font-weight: 700;
+  box-shadow: 0 0 25px rgba(255, 0, 128, 0.8), inset 0 0 10px rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.app-theme-smart-signup button:hover {
+  transform: translateY(-2px) scale(1.07);
+  box-shadow: 0 0 50px rgba(255, 102, 255, 1), 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+:root {
+  --ui-bg: #fdf4ff;
+  --ui-text: #581c87;
+  --ui-primary: #a855f7;
+  --ui-accent: #e879f9;
+  --ui-radius: 16px;
+  --ui-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}
+
+body {
+  font-family: "Candara", "Optima", sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, color-mix(in srgb, var(--ui-accent) 26%, transparent), transparent 28%),
+    radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--ui-primary) 24%, transparent), transparent 32%),
+    var(--ui-bg);
+  color: var(--ui-text);
+}
+
+#root,
+main,
+.container,
+.app,
+.wrapper,
+.form-container,
+.card,
+.section {
+  border-radius: var(--ui-radius);
+}
+
+button,
+.btn,
+input[type='submit'] {
+  background: linear-gradient(120deg, var(--ui-primary), color-mix(in srgb, var(--ui-primary) 62%, var(--ui-accent)));
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  box-shadow: var(--ui-shadow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+input[type='submit']:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.06);
+}
+
+input,
+select,
+textarea {
+  border: 1px solid color-mix(in srgb, var(--ui-primary) 40%, #ffffff);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ui-bg) 88%, #ffffff);
+  color: var(--ui-text);
+}
+
+nav,
+header,
+.card,
+.list-item,
+.table-container,
+article,
+section {
+  box-shadow: var(--ui-shadow);
+}
+
+a {
+  color: var(--ui-primary);
+}
+/* COPILOT_THEME_END: smart-signup-form */
+

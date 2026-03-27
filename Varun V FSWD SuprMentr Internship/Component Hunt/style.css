@@ -1,0 +1,245 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    background: #f8f9fa;
+    padding: 40px 20px;
+    color: #1a3a52;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #1a3a52;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.subtitle {
+    text-align: center;
+    color: #556b7d;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 20px;
+    color: #1a3a52;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #0066cc;
+    display: inline-block;
+    font-weight: 600;
+}
+
+.tree {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI Mono', 'Monaco', monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre;
+    overflow-x: auto;
+    color: #2c3e50;
+    border: 1px solid #e1e5eb;
+}
+
+.tree .label {
+    color: #0066cc;
+    font-weight: 600;
+}
+
+.comp-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e1e5eb;
+    transition: all 0.3s ease;
+}
+
+.comp-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 102, 204, 0.1);
+    border-color: #0066cc;
+}
+
+.comp-card h3 {
+    font-size: 17px;
+    color: #1a3a52;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.comp-card .tag {
+    display: inline-block;
+    background: #e6f2ff;
+    color: #0052a3;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.comp-card p {
+    font-size: 14px;
+    color: #556b7d;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+.comp-card .children {
+    font-size: 14px;
+    color: #7a8a99;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+.comp-card .children span {
+    color: #3498db;
+    font-weight: 600;
+}
+
+.summary-box {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.summary-box table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.summary-box th,
+.summary-box td {
+    text-align: left;
+    padding: 8px 12px;
+}
+
+.summary-box th {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.summary-box tr:not(:last-child) {
+    border-bottom: 1px solid #eee;
+}
+
+/* COPILOT_THEME_START: Component Hunt */
+:root {
+  --vibrant-primary: #FF0080;
+  --vibrant-accent: #00D4FF;
+  --vibrant-bg: #0A0E27;
+  --vibrant-text: #FFFFFF;
+}
+body {
+  background: linear-gradient(135deg, #0A0E27 0%, #1a1a3f 50%, #0d0d1f 100%);
+  color: var(--vibrant-text);
+}
+button, .btn, input[type='button'], input[type='submit'] {
+  background: linear-gradient(135deg, #FF0080, #FF6BB6);
+  color: white;
+  border: 2px solid #FF00FF;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 0 20px rgba(255, 0, 128, 0.6), inset 0 0 10px rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+button:hover, .btn:hover, input[type='button']:hover, input[type='submit']:hover {
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 0 0 40px rgba(255, 0, 128, 1), inset 0 0 15px rgba(255, 255, 255, 0.4), 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+:root {
+  --ui-bg: #f8f5f0;
+  --ui-text: #2f1b12;
+  --ui-primary: #ff6b35;
+  --ui-accent: #ffd166;
+  --ui-radius: 16px;
+  --ui-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}
+
+body {
+  font-family: "Trebuchet MS", "Lucida Sans", sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, color-mix(in srgb, var(--ui-accent) 26%, transparent), transparent 28%),
+    radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--ui-primary) 24%, transparent), transparent 32%),
+    var(--ui-bg);
+  color: var(--ui-text);
+}
+
+#root,
+main,
+.container,
+.app,
+.wrapper,
+.form-container,
+.card,
+.section {
+  border-radius: var(--ui-radius);
+}
+
+button,
+.btn,
+input[type='submit'] {
+  background: linear-gradient(120deg, var(--ui-primary), color-mix(in srgb, var(--ui-primary) 62%, var(--ui-accent)));
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  box-shadow: var(--ui-shadow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+input[type='submit']:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.06);
+}
+
+input,
+select,
+textarea {
+  border: 1px solid color-mix(in srgb, var(--ui-primary) 40%, #ffffff);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ui-bg) 88%, #ffffff);
+  color: var(--ui-text);
+}
+
+nav,
+header,
+.card,
+.list-item,
+.table-container,
+article,
+section {
+  box-shadow: var(--ui-shadow);
+}
+
+a {
+  color: var(--ui-primary);
+}
+/* COPILOT_THEME_END: Component Hunt */
+

@@ -1,0 +1,140 @@
+﻿body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: linear-gradient(135deg, #0a2a1f 0%, #1a4a3a 100%);
+  color: #00FF7F;
+  font-weight: 600;
+}
+
+.page {
+  max-width: 920px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  margin-bottom: 12px;
+  letter-spacing: 0.3px;
+}
+
+.count-box {
+  background: #fed7aa;
+  color: #9a3412;
+  border: 1px solid #fb923c;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #fdba74;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 16px rgba(251, 146, 60, 0.15);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.card p {
+  margin: 0 0 10px;
+}
+
+.card button {
+  border: none;
+  background: #ea580c;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* COPILOT_THEME_START: Task 4 - Dynamic Product Cart */
+:root {
+  --ui-bg: #fff7f3;
+  --ui-text: #7f1d1d;
+  --ui-primary: #ef4444;
+  --ui-accent: #fda4af;
+  --ui-radius: 16px;
+  --ui-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}
+
+body {
+  font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, color-mix(in srgb, var(--ui-accent) 26%, transparent), transparent 28%),
+    radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--ui-primary) 24%, transparent), transparent 32%),
+    var(--ui-bg);
+  color: var(--ui-text);
+}
+
+#root,
+main,
+.container,
+.app,
+.wrapper,
+.form-container,
+.card,
+.section {
+  border-radius: var(--ui-radius);
+}
+
+button,
+.btn,
+input[type='submit'] {
+  background: linear-gradient(120deg, var(--ui-primary), color-mix(in srgb, var(--ui-primary) 62%, var(--ui-accent)));
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  box-shadow: var(--ui-shadow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+input[type='submit']:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.06);
+}
+
+input,
+select,
+textarea {
+  border: 1px solid color-mix(in srgb, var(--ui-primary) 40%, #ffffff);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ui-bg) 88%, #ffffff);
+  color: var(--ui-text);
+}
+
+nav,
+header,
+.card,
+.list-item,
+.table-container,
+article,
+section {
+  box-shadow: var(--ui-shadow);
+}
+
+a {
+  color: var(--ui-primary);
+}
+/* COPILOT_THEME_END: Task 4 - Dynamic Product Cart */
+

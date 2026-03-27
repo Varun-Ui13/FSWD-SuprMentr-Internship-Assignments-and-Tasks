@@ -1,0 +1,146 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #f8fafb 100%);
+  color: #1a3a52;
+}
+
+.hero {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 40px 20px;
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+}
+
+.left,
+.right {
+  flex: 1;
+}
+
+.left {
+  background: #ffffff;
+  border: 1px solid #d1d9e0;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 0 16px;
+  background: #0066cc;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.2;
+  color: #1a3a52;
+  font-weight: 700;
+}
+
+.text {
+  margin: 20px 0 0;
+  color: #556b7d;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.buttons {
+  margin-top: 28px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.btn.primary {
+  background: #0066cc;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #0052a3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.25);
+}
+
+.btn.ghost {
+  border: 1.5px solid #0066cc;
+  color: #0066cc;
+  background: #f5faff;
+}
+
+.btn.ghost:hover {
+  background: #0066cc;
+  color: #ffffff;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d1d9e0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 102, 204, 0.1);
+  border-color: #0066cc;
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  color: #1a3a52;
+  font-weight: 600;
+}
+
+.card p {
+  margin: 0;
+  color: #556b7d;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .left {
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
+

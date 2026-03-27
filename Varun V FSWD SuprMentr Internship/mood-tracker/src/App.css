@@ -1,0 +1,189 @@
+﻿h1 {
+    text-align: center;
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.mood-btn {
+    background: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 18px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.15s;
+}
+
+.mood-btn:hover {
+    border-color: #3498db;
+    transform: scale(1.03);
+}
+
+.mood-btn.active {
+    border-color: #3498db;
+    background: #eaf2fb;
+}
+
+.mood-btn .emoji {
+    font-size: 36px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.mood-btn .label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.mood-display {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.mood-display .big-emoji {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.mood-display h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+
+.mood-display p {
+    font-size: 14px;
+    color: #777;
+}
+
+.app-theme-mood-tracker {
+  --theme-primary: #FF0080;
+  --theme-accent: #FF66FF;
+  --theme-bg: #1a001a;
+  --theme-surface: #ffffff;
+  --theme-text: #FFFFFF;
+}
+
+.app-theme-mood-tracker .container {
+  background: linear-gradient(135deg, #1a001a 0%, #3d003d 50%, #2a0a2a 100%);
+  border-radius: 24px;
+  padding: 2rem;
+  border: 3px solid #FF00FF;
+  box-shadow: 0 0 50px rgba(255, 0, 255, 0.8), inset 0 0 20px rgba(255, 102, 255, 0.2);
+}
+
+.app-theme-mood-tracker h1 {
+  color: #FF66FF;
+  text-shadow: 0 0 20px rgba(255, 102, 255, 1), 0 0 40px rgba(255, 0, 255, 0.6);
+  font-weight: 800;
+}
+
+.app-theme-mood-tracker .mood-btn {
+  border-radius: 16px;
+  border: 2px solid #FF00FF;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
+}
+
+.app-theme-mood-tracker .mood-btn.active {
+  background: linear-gradient(120deg, #FF00FF, #FF66FF);
+  transform: scale(1.12);
+  box-shadow: 0 0 40px rgba(255, 102, 255, 1), 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+:root {
+  --ui-bg: #f0f9ff;
+  --ui-text: #0f172a;
+  --ui-primary: #0ea5e9;
+  --ui-accent: #22d3ee;
+  --ui-radius: 16px;
+  --ui-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}
+
+body {
+  font-family: "Century Gothic", "Futura", sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, color-mix(in srgb, var(--ui-accent) 26%, transparent), transparent 28%),
+    radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--ui-primary) 24%, transparent), transparent 32%),
+    var(--ui-bg);
+  color: var(--ui-text);
+}
+
+#root,
+main,
+.container,
+.app,
+.wrapper,
+.form-container,
+.card,
+.section {
+  border-radius: var(--ui-radius);
+}
+
+button,
+.btn,
+input[type='submit'] {
+  background: linear-gradient(120deg, var(--ui-primary), color-mix(in srgb, var(--ui-primary) 62%, var(--ui-accent)));
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  box-shadow: var(--ui-shadow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+input[type='submit']:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.06);
+}
+
+input,
+select,
+textarea {
+  border: 1px solid color-mix(in srgb, var(--ui-primary) 40%, #ffffff);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ui-bg) 88%, #ffffff);
+  color: var(--ui-text);
+}
+
+nav,
+header,
+.card,
+.list-item,
+.table-container,
+article,
+section {
+  box-shadow: var(--ui-shadow);
+}
+
+a {
+  color: var(--ui-primary);
+}
+/* COPILOT_THEME_END: mood-tracker */
+

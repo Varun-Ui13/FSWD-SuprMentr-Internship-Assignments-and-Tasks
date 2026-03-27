@@ -1,0 +1,219 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    background: #f8f9fa;
+    padding: 40px 20px;
+    color: #1a3a52;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 36px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border: 1px solid #d1d9e0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #1a3a52;
+    margin-bottom: 32px;
+    font-weight: 700;
+}
+
+.field {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #284f71;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    border: 1.5px solid #d1d9e0;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.2s ease;
+    font-family: inherit;
+    background: #ffffff;
+}
+
+input:focus {
+    border-color: #0066cc;
+    box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+}
+
+input.input-error {
+    border-color: #d32f2f;
+    background: #ffebee;
+}
+
+input.input-success {
+    border-color: #2e7d32;
+    background: #f1f8f4;
+}
+
+.error-msg {
+    display: block;
+    font-size: 13px;
+    color: #d32f2f;
+    margin-top: 6px;
+    min-height: 18px;
+    font-weight: 500;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #0066cc;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #0052a3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 102, 204, 0.25);
+}
+
+.success-msg {
+    display: none;
+    text-align: center;
+    padding: 16px;
+    margin-top: 24px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* COPILOT_THEME_START: Interactive Form */
+:root {
+  --vibrant-primary: #0080FF;
+  --vibrant-accent: #00D4FF;
+  --vibrant-bg: #000a1f;
+  --vibrant-text: #FFFFFF;
+}
+body {
+  background: linear-gradient(135deg, #000a1f 0%, #001a4d 50%, #000f2e 100%);
+  color: var(--vibrant-text);
+}
+input, select, textarea {
+  border: 2px solid #0080FF;
+  background: rgba(0, 128, 255, 0.1);
+  color: #00D4FF;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+  font-weight: 500;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #00D4FF;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.8), inset 0 0 10px rgba(0, 212, 255, 0.2);
+}
+button, .btn, input[type='button'], input[type='submit'] {
+  background: linear-gradient(135deg, #0080FF, #00B4FF);
+  color: #FFFFFF;
+  border: 2px solid #00D4FF;
+  font-weight: 700;
+  box-shadow: 0 0 25px rgba(0, 180, 255, 0.8), inset 0 0 10px rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+button:hover, .btn:hover, input[type='button']:hover, input[type='submit']:hover {
+  transform: scale(1.07) translateY(-3px);
+  box-shadow: 0 0 50px rgba(0, 212, 255, 1), 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+:root {
+  --ui-bg: #fff7ed;
+  --ui-text: #7c2d12;
+  --ui-primary: #ea580c;
+  --ui-accent: #fbbf24;
+  --ui-radius: 16px;
+  --ui-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55);
+}
+
+body {
+  font-family: "Verdana", "Geneva", sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, color-mix(in srgb, var(--ui-accent) 26%, transparent), transparent 28%),
+    radial-gradient(circle at 92% 88%, color-mix(in srgb, var(--ui-primary) 24%, transparent), transparent 32%),
+    var(--ui-bg);
+  color: var(--ui-text);
+}
+
+#root,
+main,
+.container,
+.app,
+.wrapper,
+.form-container,
+.card,
+.section {
+  border-radius: var(--ui-radius);
+}
+
+button,
+.btn,
+input[type='submit'] {
+  background: linear-gradient(120deg, var(--ui-primary), color-mix(in srgb, var(--ui-primary) 62%, var(--ui-accent)));
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  box-shadow: var(--ui-shadow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+input[type='submit']:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.06);
+}
+
+input,
+select,
+textarea {
+  border: 1px solid color-mix(in srgb, var(--ui-primary) 40%, #ffffff);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ui-bg) 88%, #ffffff);
+  color: var(--ui-text);
+}
+
+nav,
+header,
+.card,
+.list-item,
+.table-container,
+article,
+section {
+  box-shadow: var(--ui-shadow);
+}
+
+a {
+  color: var(--ui-primary);
+}
+/* COPILOT_THEME_END: Interactive Form */
+
